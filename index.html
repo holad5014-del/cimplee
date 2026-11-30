@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz cumpleaños, Ross 💗</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="inicio">
+  <div class="luces"></div>
+  <div class="estrellas" aria-hidden="true"></div>
+  <main class="escena">
+    <div class="guirnalda">✦　★　✧　★　✦　★　✧　★　✦</div>
+    <div class="corazones" aria-hidden="true">
+      <span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span>
+    </div>
+
+    <header class="encabezado">
+      <div class="corona">♛</div>
+      <p class="feliz">¡Feliz</p>
+      <h1>Cumpleaños</h1>
+      <div class="nombre">Ross</div>
+      <p class="dedicatoria">Que este nuevo año de tu vida<br>esté lleno de alegría, amor y muchos sueños cumplidos.</p>
+    </header>
+
+    <section class="decoracion" aria-label="Pastel y flores">
+      <div class="ramo ramo-izq"><img src="ramo-ross.png" alt="Ramo de rosas"></div>
+      <div class="pastel-wrap"><img class="pastel" src="pastel.svg" alt="Pastel rosado de cumpleaños"></div>
+      <div class="ramo ramo-der"><img src="ramo-ross.png" alt="Ramo de rosas"></div>
+    </section>
+
+    <div class="regalos">
+      <img src="regalo.svg" alt="Regalo">
+      <img src="regalo.svg" alt="Regalo">
+    </div>
+
+    <a class="boton-pulsa" href="carta.html">Pulsa Aquí <span>♡</span></a>
+
+    <div class="reproductor">
+      <button id="play" class="play" aria-label="Reproducir música">▶</button>
+      <div class="pista"><strong>♫ Feliz Cumpleaños</strong><small>Una canción especial para Ross</small></div>
+      <span class="nota">♪</span>
+    </div>
+    <audio id="musica" src="cumpleanos.mp3" loop preload="auto"></audio>
+  </main>
+  <script src="inicio.js"></script>
+</body>
+</html>
